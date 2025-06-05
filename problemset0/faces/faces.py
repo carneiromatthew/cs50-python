@@ -1,7 +1,8 @@
-def convert():
-    x=input()
+def convert(x):
     result=x.replace(":)","😊").replace(":(","🙁")
     return result
-def main():
-    print(result)
 
+def main():
+    text = input()
+    print(convert(text))
+main()
