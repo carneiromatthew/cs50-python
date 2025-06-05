@@ -3,5 +3,6 @@ def convert():
     result=x.replace(":)","😊") and
     result=x.replace(":(","🙁")
     return result
-main=convert() 
+def main():
+    print(result)
 
