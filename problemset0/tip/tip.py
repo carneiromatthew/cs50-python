@@ -6,11 +6,12 @@ def main():
 
 
 def dollars_to_float(d):
-    x=float(input())
-    return x.replace("$","")
+    return float(d.replace("$",""))
+
+
 
 def percent_to_float(p):
-    y=float(input( ,"%"))
+    return float(p.replace("%", ""))
 
 
 main()
