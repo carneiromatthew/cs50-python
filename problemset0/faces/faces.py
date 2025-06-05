@@ -1,5 +1,5 @@
 def convert(x):
-    result=x.replace(":)","").replace(":(","🙁")
+    result=x.replace(":)","🙂").replace(":(","🙁")
     return result
 
 def main():
