@@ -1,1 +1,2 @@
-main= input().convert()
+convert= input()
+main= convert.replace(":)",
