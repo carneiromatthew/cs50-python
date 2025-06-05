@@ -1,2 +1,2 @@
 convert= input()
-main= convert.replace(":)",
+main= convert.replace(":)","😊")
