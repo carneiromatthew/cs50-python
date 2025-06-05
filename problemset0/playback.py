@@ -1,2 +1,2 @@
 x=input()
-print()
+playback="...".join(x.split())
