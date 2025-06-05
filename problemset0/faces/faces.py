@@ -1,7 +1,6 @@
 def convert():
     x=input()
-    result=x.replace(":)","😊") and
-    result=x.replace(":(","🙁")
+    result=x.replace(":)","😊").replace(":(","🙁")
     return result
 def main():
     print(result)
