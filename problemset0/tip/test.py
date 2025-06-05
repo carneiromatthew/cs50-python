@@ -1,2 +1,3 @@
-y=float(input( "%"))
-print(y)
+y=float(input( )), "%"
+z=y/100
+print(z)
