@@ -9,6 +9,8 @@ def get_level():
     while True:
         try:
             level = int(input("Level: "))
+        except ValueError:
+            continue
 
 
 def generate_integer(level):
