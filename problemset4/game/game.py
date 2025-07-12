@@ -16,6 +16,8 @@ def main():
       try:
         guess=int(input("Guess: "))
       except ValueError:
+         continue
+      if 
 
 
 
