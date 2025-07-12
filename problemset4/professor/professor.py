@@ -16,6 +16,14 @@ def main():
             except ValueError:
                 print("EEE")
                 tries+=1
+                continue
+            if guess==x + y:
+                score += 1
+                break
+            else:
+                print ("EEE")
+                tries+=1
+                
 
 
 def get_level():
