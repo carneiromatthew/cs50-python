@@ -25,7 +25,7 @@ def main():
                 tries+=1
                 if tries ==3:
                     print(f"{x} + {y} = {x + y}")
-    print(score)
+    print("Score: ", score)
 
 
 def get_level():
