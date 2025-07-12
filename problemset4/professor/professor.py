@@ -2,7 +2,12 @@ import random
 
 
 def main():
-    ...
+
+    score=0
+
+    for i in range(10):
+        x=generate_integer(level)
+        y=generate_integer(level)
 
 
 def get_level():
@@ -22,7 +27,7 @@ def generate_integer(level):
         return random.randint(10,99)
     elif level==3:
         return random.randint(100,999)
-    else
+    else:
         raise ValueError
 
 
