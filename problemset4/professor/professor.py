@@ -2,12 +2,12 @@ import random
 
 
 def main():
-
+    n=get_level
     score=0
 
     for i in range(10):
-        x=generate_integer(level)
-        y=generate_integer(level)
+        x=generate_integer(n)
+        y=generate_integer(n)
 
 
 def get_level():
