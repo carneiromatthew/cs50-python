@@ -17,7 +17,12 @@ def main():
         guess=int(input("Guess: "))
       except ValueError:
          continue
-      if 
+      if guess<1:
+         continue
+      if guess > level:
+         print("Too Large!")
+      elif guess < level:
+         print("Too Small!")
 
 
 
