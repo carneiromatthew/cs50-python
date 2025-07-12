@@ -1,14 +1,17 @@
 import random
 
 def main():
+  #level part
    while True:
       try:
-        level=int(input("Level: "))
+        n=int(input("Level: "))
       except ValueError:
          continue
-      if level>0:
+      if n>0:
          break
 
+    level=random.randint(1,n)
+    #guess part
 
 
 
