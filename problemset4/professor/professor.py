@@ -11,6 +11,8 @@ def get_level():
             level = int(input("Level: "))
         except ValueError:
             continue
+        if level in (1,2,3):
+            return level
 
 
 def generate_integer(level):
