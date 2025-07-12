@@ -20,12 +20,18 @@ def main():
       if guess<1:
          continue
       if guess > level:
-         print("Too Large!")
+         print("Too large!")
       elif guess < level:
-         print("Too Small!")
+         print("Too small!")
+      elif guess == level:
+         print("Just right!")
+         break
+
+if __name__== "__main__":
+    main()
 
 
 
 
-main()
+
 
