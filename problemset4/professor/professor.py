@@ -2,12 +2,18 @@ import random
 
 
 def main():
-    n=get_level
+    n=get_level()
     score=0
 
     for i in range(10):
         x=generate_integer(n)
         y=generate_integer(n)
+        tries=0
+
+        while tries<3:
+            try:
+                guess= int(input(f"{x} + {y} = "))
+            except ValueError
 
 
 def get_level():
