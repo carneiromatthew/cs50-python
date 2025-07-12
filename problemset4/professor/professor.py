@@ -13,7 +13,9 @@ def main():
         while tries<3:
             try:
                 guess= int(input(f"{x} + {y} = "))
-            except ValueError
+            except ValueError:
+                print("EEE")
+                tries+=1
 
 
 def get_level():
