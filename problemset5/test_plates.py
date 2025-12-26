@@ -8,4 +8,8 @@ def test_length():
     assert is_valid("AB") == True
     assert is_valid("ABCDEF") == True
 
+def test_alphanumeric():
+    assert is_valid("1A")==False
+    assert is_valid("A1")==False
+
 
