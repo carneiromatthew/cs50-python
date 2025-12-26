@@ -16,4 +16,4 @@ def test_alnum():
     assert is_valid("AB CD") == False
     assert is_valid("AB.CD") == False
 
-
+def test_
