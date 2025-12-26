@@ -1,10 +1,10 @@
 def main():
-    
-
-def greeting():
     x= input("Greeting: ")
-    if x.lower().strip().startswith("hello"):
-        print("$0")
+
+def value(greeting):
+    greeting= greeting.lower().strip()
+    if greeting.startswith("hello"):
+        return 0
     elif x.lower().strip().startswith("h"):
         print("$20")
     else:
