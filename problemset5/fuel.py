@@ -1,32 +1,38 @@
 def main():
     while True:
         try:
-            frac=fraction()
-            if frac >=99:
-                print("F")
-
-            elif frac <=1:
-                print("E")
-
-            else:
-                print(f"{frac}%")
+            frac = input("Fraction: ")
+            percent = convert(frac)
+            print(gauge(percent))
             break
         except (ValueError, ZeroDivisionError):
             pass
 
 
-
-def fraction():
-    s = input("Fraction: ")
-    if "/" not in s:
+def convert(fraction):
+    if "/" not in fraction:
         raise ValueError
-    x_str,y_str=s.split("/")
-    x=int(x_str)
-    y=int(y_str)
-    if y==0:
+
+    x_str, y_str = fraction.split("/")
+    x = int(x_str)
+    y = int(y_str)
+
+    if y == 0:
         raise ZeroDivisionError
-    if x<0 or x>y:
+    if x < 0 or x > y:
         raise ValueError
-    return round(x/y*100)
 
-main()
+    return round(x / y * 100)
+
+
+def gauge(percentage):
+    if percentage >= 99:
+        return "F"
+    elif percentage <= 1:
+        return "E"
+    else:
+        return f"{percentage}%"
+
+
+if __name__ == "__main__":
+    main()
