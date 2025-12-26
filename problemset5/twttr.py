@@ -1,6 +1,6 @@
 def main():
     x=input("Input: ")
-    print(f"Output: , {shorten(x)}")
+    print(f"Output:  {shorten(x)}")
 
 def shorten(word):
     result=""
