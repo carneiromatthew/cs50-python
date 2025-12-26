@@ -16,4 +16,12 @@ def test_alnum():
     assert is_valid("AB CD") == False
     assert is_valid("AB.CD") == False
 
-def test_
+def test_numbers_at_end():
+    assert is_valid("AB12") == True
+    assert is_valid("AB12C") == False
+    assert is_valid("AB1C") == False
+
+def test_no_leading_zero():
+    assert is_valid("AB0") == False
+    assert is_valid("AB012") == False
+    assert is_valid("AB10") == True
