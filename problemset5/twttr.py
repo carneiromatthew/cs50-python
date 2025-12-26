@@ -1,12 +1,16 @@
 def main():
     x=input("Input: ")
-    print("Output: ", y)
-    y= ""
-    vowels=["a","e","i","o","u"]
+    print(f"Output: , {shorten(x)}")
 
-    for z in x:
-        if z.lower()not in vowels:
-            y+=z
+    def shorten(word):
+        result=""
+        vowels=["a","e","i","o","u"]
+
+        for char in word:
+            if char.lower() not in vowels:
+                result += char
+        return result
+
 
 
 main()
