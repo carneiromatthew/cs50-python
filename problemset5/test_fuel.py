@@ -14,6 +14,8 @@ def test_convert_errors():
         convert("cat")
     with pytest.raises(ValueError):
         convert("3/2")
+    with pytest.raises(ValueError):
+        convert("-1/2")
     with pytest.raises(ZeroDivisionError):
         convert("1/0")
 
