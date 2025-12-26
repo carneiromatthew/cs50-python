@@ -1,12 +1,16 @@
 def main():
-    x= input("Greeting: ")
+    greeting= input("Greeting: ")
+    print(f"${value(greeting)}")
 
 def value(greeting):
     greeting= greeting.lower().strip()
     if greeting.startswith("hello"):
         return 0
-    elif x.lower().strip().startswith("h"):
-        print("$20")
+    elif greeting.startswith("h"):
+        return 20
     else:
-        print("$100")
-greeting()
+        return 100
+
+if __name__ == "__main__":
+    main()
+
