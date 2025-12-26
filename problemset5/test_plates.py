@@ -12,4 +12,8 @@ def test_alphanumeric():
     assert is_valid("1A")==False
     assert is_valid("A1")==False
 
+def test_alnum():
+    assert is_valid("AB CD") == False
+    assert is_valid("AB.CD") == False
+
 
