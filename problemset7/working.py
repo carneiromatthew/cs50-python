@@ -42,3 +42,6 @@ def convert_one(t):
             hour += 12
 
     return f"{hour:02}:{minute:02}"
+
+    if __name__ == "__main__":
+        main()
