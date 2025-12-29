@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    time= r"^(\d{1,2})"
+    time= r"^(\d{1,2})(?::([0-5]\d))? (AM|PM) to (\d{1,2})(?::([0-5]\d))? (AM|PM)$"
 
 
 
