@@ -34,6 +34,9 @@ def convert_one(t):
     if not 1 <= hour <= 12 or not 0 <= minute <= 59:
         raise ValueError
 
+    if ":" in time and len(min_str) != 2:
+        raise ValueError
+
     if period == "AM":
         if hour == 12:
             hour = 0
