@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    time= r""
+    time= r"^(\d{1,2})"
 
 
 
