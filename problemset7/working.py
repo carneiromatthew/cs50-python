@@ -7,13 +7,38 @@ def main():
 
 
 def convert(s):
-    time= r"^(\d{1,2})(?::([0-5]\d))? (AM|PM) to (\d{1,2})(?::([0-5]\d))? (AM|PM)$"
-    m = re.fullmatch(time, s)
-    if not m:
+    try:
+        start, end = s.split(" to ")
+        return f"{convert_one(start)} to {convert_one(end)}"
+    except Exception:
         raise ValueError
 
 
+def convert_one(t):
+    time, period = t.split(" ")
 
+    if period not in ("AM", "PM"):
+        raise ValueError
 
-if __name__ == "__main__":
-    main()
+    if ":" in time:
+        hour_str, min_str = time.split(":")
+    else:
+        hour_str, min_str = time, "00"
+
+    if not hour_str.isdigit() or not min_str.isdigit():
+        raise ValueError
+
+    hour = int(hour_str)
+    minute = int(min_str)
+
+    if not 1 <= hour <= 12 or not 0 <= minute <= 59:
+        raise ValueError
+
+    if period == "AM":
+        if hour == 12:
+            hour = 0
+    else:  # PM
+        if hour != 12:
+            hour += 12
+
+    return f"{hour:02}:{minute:02}"
