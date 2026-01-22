@@ -19,3 +19,18 @@ How to run:
 
 Within the project directory, you can type in the terminal python project.py
 You will see a menu with numbered options. Enter the number corresponding to the action you want to perform.
+
+Menu Options:
+
+| Option | Description                                               |
+| ------ | --------------------------------------------------------- |
+| 1      | List all tasks (sorted by status, due date, and priority) |
+| 2      | Add a new task                                            |
+| 3      | Mark a task as done                                       |
+| 4      | Undo a completed task                                     |
+| 5      | Delete a task                                             |
+| 6      | Generate an auto-schedule suggestion                      |
+| 7      | Export tasks to `tasks.csv`                               |
+| 8      | Import tasks from `tasks.csv`                             |
+| 9      | Save tasks to `planner.json`                              |
+| 10     | Quit the program                                          |
