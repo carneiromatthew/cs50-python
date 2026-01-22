@@ -2,7 +2,7 @@ Study Planner:
 
 My final project is a study planner, a command-line application written in Python that helps students manage assignments and study tasks efficiently.
 
-Users can add tasks with a due date and write the estimated time taken to complete said task. They can then mark as completed, generate an auto-scheduling study suggestion, and import/export tasks using CSV files.
+Users can add tasks with a due date, priority and write the estimated time taken to complete said task. They can then mark as completed, generate an auto-scheduling study suggestion, and import/export tasks using CSV files.
 
 The project is designed to be simple, reliable, and practical, while demonstrating core Python concepts such as file I/O, classes, testing, and data validation.
 
@@ -34,3 +34,4 @@ Menu Options:
 | 8      | Import tasks from `tasks.csv`                             |
 | 9      | Save tasks to `planner.json`                              |
 | 10     | Quit the program                                          |
+
