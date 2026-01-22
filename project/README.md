@@ -8,12 +8,12 @@ The project is designed to be simple, reliable, and practical, while demonstrati
 
 Features:
 
--Add, list, delete, and update study tasks
--Mark tasks as done or pending
--Automatically generate a study schedule based on deadlines and estimated time
--Persistent storage using JSON
--CSV import/export for backup or bulk editing
--Fully tested with pytest
+-   Add, list, delete, and update study tasks
+-   Mark tasks as done or pending
+-   Automatically generate a study schedule based on deadlines and estimated time
+-   Persistent storage using JSON
+-   CSV import/export for backup or bulk editing
+-   Fully tested with pytest
 
 How to run:
 
@@ -40,10 +40,10 @@ Auto-Scheduling Logic:
 The auto-schedule feature distributes study time evenly across the days leading up to a task’s deadline.
 
 For each pending task:
--The number of days remaining until the due date is calculated
--The estimated minutes are divided evenly across those days
--Overdue tasks are scheduled entirely for today
--This produces a realistic and easy-to-follow study plan.
+-   The number of days remaining until the due date is calculated
+-   The estimated minutes are divided evenly across those days
+-   Overdue tasks are scheduled entirely for today
+-   This produces a realistic and easy-to-follow study plan.
 
 CSV Import / Export :
 
@@ -66,3 +66,18 @@ Data Storage:
 -   Import CSV
 -   Save
 
+Design Choices:
+
+-   JSON is used for persistent storage due to its simplicity and readability
+-   CSV is used for portability and bulk editing
+-   Validation logic is separated from user input to ensure testability
+-   Auto-scheduling prioritizes clarity over complexity
+-   Menu-based interface keeps the program beginner-friendly
+
+Demo Video:
+
+
+Author:
+Name: Mateus Carneiro
+Course: CS50’s Introduction to Programming with Python
+Year: 2026
