@@ -35,3 +35,12 @@ Menu Options:
 | 9      | Save tasks to `planner.json`                              |
 | 10     | Quit the program                                          |
 
+Auto-Scheduling Logic
+
+The auto-schedule feature distributes study time evenly across the days leading up to a task’s deadline.
+
+For each pending task:
+-The number of days remaining until the due date is calculated
+-The estimated minutes are divided evenly across those days
+-Overdue tasks are scheduled entirely for today
+-This produces a realistic and easy-to-follow study plan.
