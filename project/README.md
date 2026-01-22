@@ -1,3 +1,21 @@
 Study Planner:
 
-My final project is a study planner, a command-line application written in Python that helps 
+My final project is a study planner, a command-line application written in Python that helps students manage assignments and study tasks efficiently.
+
+Users can add tasks with a due date and write the estimated time taken to complete said task. They can then mark as completed, generate an auto-scheduling study suggestion, and import/export tasks using CSV files.
+
+The project is designed to be simple, reliable, and practical, while demonstrating core Python concepts such as file I/O, classes, testing, and data validation.
+
+Features:
+
+-Add, list, delete, and update study tasks
+-Mark tasks as done or pending
+-Automatically generate a study schedule based on deadlines and estimated time
+-Persistent storage using JSON
+-CSV import/export for backup or bulk editing
+-Fully tested with pytest
+
+How to run:
+
+Within the project directory, you can type in the terminal python project.py
+You will see a menu with numbered options. Enter the number corresponding to the action you want to perform.
