@@ -35,7 +35,7 @@ Menu Options:
 | 9      | Save tasks to `planner.json`                              |
 | 10     | Quit the program                                          |
 
-Auto-Scheduling Logic
+Auto-Scheduling Logic:
 
 The auto-schedule feature distributes study time evenly across the days leading up to a task’s deadline.
 
@@ -44,3 +44,16 @@ For each pending task:
 -The estimated minutes are divided evenly across those days
 -Overdue tasks are scheduled entirely for today
 -This produces a realistic and easy-to-follow study plan.
+
+CSV Import / Export :
+
+The CSV file must have the following format:
+
+title,subject,due_date,due_time,priority,estimate_min,status
+
+Example Row
+Finish CS50 Project,CS50P,2026-01-20,23:59,high,120,pending
+
+IDs are not stored in CSV files, they are reassigned automatically when tasks are imported, the CSV import adds tasks to memory (use Save to persist them).
+
+
