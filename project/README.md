@@ -56,4 +56,13 @@ Finish CS50 Project,CS50P,2026-01-20,23:59,high,120,pending
 
 IDs are not stored in CSV files, they are reassigned automatically when tasks are imported, the CSV import adds tasks to memory (use Save to persist them).
 
+Data Storage:
+
+-planner.json is the primary storage file
+-It is automatically created when saving tasks
+
+-To restore tasks from CSV:
+-   Delete planner.json
+-   Import CSV
+-   Save
 
