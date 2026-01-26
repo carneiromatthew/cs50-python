@@ -1,4 +1,10 @@
-Study Planner:
+Study/Task Planner:
+
+Author:
+Name: Mateus Carneiro   
+Course: CS50’s Introduction to Programming with Python
+Year: 2026
+
 
 My final project is a study planner, a command-line application written in Python that helps students manage assignments and study tasks efficiently.
 
@@ -77,7 +83,3 @@ Design Choices:
 Demo Video:
 
 
-Author:
-Name: Mateus Carneiro
-Course: CS50’s Introduction to Programming with Python
-Year: 2026
