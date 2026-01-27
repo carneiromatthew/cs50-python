@@ -1,7 +1,7 @@
 Study/Task Planner:
 
 Author:
-Name: Mateus Carneiro   
+Name: Mateus Carneiro
 Course: CS50’s Introduction to Programming with Python
 Year: 2026
 
@@ -81,5 +81,5 @@ Design Choices:
 -   Menu-based interface keeps the program beginner-friendly
 
 Demo Video:
-
+URL here: https://youtu.be/xyB4Tx8XEho
 
