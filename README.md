@@ -1,0 +1,1 @@
+Over the summer of 2025 I completed the course CS50: Introduction to Programming with Python, taught by Harvard university where I completed 8 problems sets followed by a final project in which I created an automated version of a study planner. Everything is shown in this project. I hope you enjoy!
